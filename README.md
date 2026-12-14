@@ -94,5 +94,5 @@ and useful hints for developers can be found in [doc/developer-notes.md](doc/dev
 Documentation & Security
 ------------------------
 
-* **White Paper:** [Universal_Standard_Franc_USFF_White_Paper_v1.1.md](Universal_Standard_Franc_USFF_White_Paper_v1.1.md)
+* **White Paper:** [USFranc_(USFF)_Cross-Chain_Bridge_&_Decentralized_Exchange_(DEX)_Architecture.md](USFranc_(USFF)_Cross-Chain_Bridge_&_Decentralized_Exchange_(DEX)_Architecture.md)
 * **Security Policy:** [SECURITY.md](SECURITY.md)
